@@ -1,0 +1,2523 @@
+{
+  "tenant": {
+    "id": "00000000-0000-4000-8000-000000000001",
+    "slug": "key-street",
+    "name": "Key Street",
+    "whatsappPhone": "573176576059",
+    "currency": "COP",
+    "locale": "es-CO",
+    "branding": {
+      "promoBar": "Envío express gratis a toda Colombia por compras superiores a $300.000 COP"
+    },
+    "settings": {
+      "ragTopK": 6,
+      "freeShippingFromCop": 300000
+    }
+  },
+  "brands": [
+    {
+      "slug": "nike",
+      "name": "Nike"
+    },
+    {
+      "slug": "jordan",
+      "name": "Jordan"
+    },
+    {
+      "slug": "adidas",
+      "name": "Adidas"
+    },
+    {
+      "slug": "puma",
+      "name": "Puma"
+    },
+    {
+      "slug": "new-balance",
+      "name": "New Balance"
+    },
+    {
+      "slug": "converse",
+      "name": "Converse"
+    },
+    {
+      "slug": "vans",
+      "name": "Vans"
+    }
+  ],
+  "products": [
+    {
+      "id": "00000000-0000-4000-8000-000000000100",
+      "slug": "nike-air-force-1-low-07-blanco",
+      "name": "Nike Air Force 1 '07 (Blanco)",
+      "brand": "Nike",
+      "brandSlug": "nike",
+      "modelCode": "AF1",
+      "category": "SNEAKERS",
+      "silhouette": "LOW",
+      "colorway": "Blanco",
+      "shortDescription": "El blanco total de perfil bajo que sigue marcando la pauta en la calle: cuero liso, suela gruesa y una silueta que combina con todo.",
+      "description": "Capellada de cuero con perforaciones en la puntera, cuello ligeramente acolchado y suela de caucho con patrón de pivote. Un básico de rotación diaria que envejece bien con un cuidado sencillo.",
+      "badge": "BESTSELLER",
+      "originalPriceCop": 584950,
+      "discountPercent": 10,
+      "discountPriceCop": 526400,
+      "finalPriceCop": 526400,
+      "hasDiscount": true,
+      "images": {
+        "basePath": "/assets/products/nike-air-force-1-low-07-blanco/",
+        "files": [
+          "nike-air-force-1-low-07-blanco-1.960.webp",
+          "nike-air-force-1-low-07-blanco-2.960.webp",
+          "nike-air-force-1-low-07-blanco-3.960.webp",
+          "nike-air-force-1-low-07-blanco-4.960.webp"
+        ],
+        "aspect": "4/5",
+        "ready": true
+      },
+      "availableSizes": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "styleTags": [
+        "clasico",
+        "urbano",
+        "cuero",
+        "blanco",
+        "basquet"
+      ],
+      "model3dReady": true,
+      "model3dUrl": "/assets/models/nike-air-force-1-low-07-blanco.glb",
+      "isActive": true,
+      "materialSpecs": {
+        "upper": "Cuero plena flor",
+        "lining": "Textil transpirable",
+        "midsole": "Espuma con unidad Air encapsulada",
+        "outsole": "Caucho con patrón pivote",
+        "closure": "Cordones planos",
+        "fit": "TRUE_TO_SIZE",
+        "weightGrams": 480,
+        "care": [
+          "Limpiar con paño húmedo",
+          "No usar lavadora"
+        ],
+        "palette": {
+          "upper": "#FFFFFF",
+          "accent": "#E4E4E0",
+          "sole": "#F4F4F0"
+        },
+        "hotspots": [
+          {
+            "id": "upper",
+            "label": "Cuero plena flor",
+            "position": [
+              0.02,
+              0.06,
+              0.05
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "midsole",
+            "label": "Espuma con unidad Air encapsulada",
+            "position": [
+              -0.09,
+              0.015,
+              0.04
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "outsole",
+            "label": "Caucho con patrón pivote",
+            "position": [
+              0,
+              -0.01,
+              0
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ]
+          }
+        ]
+      },
+      "variants": [
+        {
+          "id": "nike-air-force-1-low-07-blanco-36",
+          "sku": "AF1-36",
+          "sizeEu": 36,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "nike-air-force-1-low-07-blanco-37",
+          "sku": "AF1-37",
+          "sizeEu": 37,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "nike-air-force-1-low-07-blanco-38",
+          "sku": "AF1-38",
+          "sizeEu": 38,
+          "stock": 5,
+          "inStock": true
+        },
+        {
+          "id": "nike-air-force-1-low-07-blanco-39",
+          "sku": "AF1-39",
+          "sizeEu": 39,
+          "stock": 6,
+          "inStock": true
+        },
+        {
+          "id": "nike-air-force-1-low-07-blanco-40",
+          "sku": "AF1-40",
+          "sizeEu": 40,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "nike-air-force-1-low-07-blanco-41",
+          "sku": "AF1-41",
+          "sizeEu": 41,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "nike-air-force-1-low-07-blanco-42",
+          "sku": "AF1-42",
+          "sizeEu": 42,
+          "stock": 5,
+          "inStock": true
+        },
+        {
+          "id": "nike-air-force-1-low-07-blanco-43",
+          "sku": "AF1-43",
+          "sizeEu": 43,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "nike-air-force-1-low-07-blanco-44",
+          "sku": "AF1-44",
+          "sizeEu": 44,
+          "stock": 3,
+          "inStock": true
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000101",
+      "slug": "adidas-superstar",
+      "name": "Adidas Superstar (Blanco / Negro)",
+      "brand": "Adidas",
+      "brandSlug": "adidas",
+      "modelCode": "SST",
+      "category": "SNEAKERS",
+      "silhouette": "LOW",
+      "colorway": "Blanco / Negro",
+      "shortDescription": "La puntera de goma en concha y las tres franjas en contraste hacen de este modelo un ícono del baloncesto que pasó a la cultura urbana.",
+      "description": "Cuero liso con franjas laterales en contraste, puntera de goma tipo concha y suela de caucho en espiga. Perfil bajo y horma cómoda para todo el día.",
+      "badge": "CLÁSICO",
+      "originalPriceCop": 549950,
+      "discountPercent": 0,
+      "discountPriceCop": null,
+      "finalPriceCop": 549950,
+      "hasDiscount": false,
+      "images": {
+        "basePath": "/assets/products/adidas-superstar/",
+        "files": [
+          "adidas-superstar-1.960.webp",
+          "adidas-superstar-2.960.webp",
+          "adidas-superstar-3.960.webp",
+          "adidas-superstar-4.960.webp"
+        ],
+        "aspect": "4/5",
+        "ready": true
+      },
+      "availableSizes": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "styleTags": [
+        "clasico",
+        "retro",
+        "cuero",
+        "basquet"
+      ],
+      "model3dReady": true,
+      "model3dUrl": "/assets/models/adidas-superstar.glb",
+      "isActive": true,
+      "materialSpecs": {
+        "upper": "Cuero liso con puntera de goma tipo concha",
+        "lining": "Textil",
+        "midsole": "Caucho moldeado",
+        "outsole": "Caucho con patrón de espiga",
+        "closure": "Cordones planos",
+        "fit": "TRUE_TO_SIZE",
+        "weightGrams": 470,
+        "care": [
+          "Limpiar con paño húmedo",
+          "No usar lavadora"
+        ],
+        "palette": {
+          "upper": "#FFFFFF",
+          "accent": "#111111",
+          "sole": "#F1F1EF"
+        },
+        "hotspots": [
+          {
+            "id": "upper",
+            "label": "Cuero liso con puntera de goma tipo concha",
+            "position": [
+              0.02,
+              0.06,
+              0.05
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "midsole",
+            "label": "Caucho moldeado",
+            "position": [
+              -0.09,
+              0.015,
+              0.04
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "outsole",
+            "label": "Caucho con patrón de espiga",
+            "position": [
+              0,
+              -0.01,
+              0
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ]
+          }
+        ]
+      },
+      "variants": [
+        {
+          "id": "adidas-superstar-36",
+          "sku": "SST-36",
+          "sizeEu": 36,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "adidas-superstar-37",
+          "sku": "SST-37",
+          "sizeEu": 37,
+          "stock": 5,
+          "inStock": true
+        },
+        {
+          "id": "adidas-superstar-38",
+          "sku": "SST-38",
+          "sizeEu": 38,
+          "stock": 6,
+          "inStock": true
+        },
+        {
+          "id": "adidas-superstar-39",
+          "sku": "SST-39",
+          "sizeEu": 39,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "adidas-superstar-40",
+          "sku": "SST-40",
+          "sizeEu": 40,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "adidas-superstar-41",
+          "sku": "SST-41",
+          "sizeEu": 41,
+          "stock": 5,
+          "inStock": true
+        },
+        {
+          "id": "adidas-superstar-42",
+          "sku": "SST-42",
+          "sizeEu": 42,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "adidas-superstar-43",
+          "sku": "SST-43",
+          "sizeEu": 43,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "adidas-superstar-44",
+          "sku": "SST-44",
+          "sizeEu": 44,
+          "stock": 4,
+          "inStock": true
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000102",
+      "slug": "nike-dunk-low-retro-panda",
+      "name": "Nike Dunk Low Retro (Panda / Blanco y Negro)",
+      "brand": "Nike",
+      "brandSlug": "nike",
+      "modelCode": "DNK",
+      "category": "SNEAKERS",
+      "silhouette": "LOW",
+      "colorway": "Blanco / Negro",
+      "shortDescription": "Bloques en blanco y negro sobre una base de baloncesto de los 80: el Dunk de perfil bajo más versátil para el día a día.",
+      "description": "Cuero con paneles superpuestos en dos tonos, cuello acolchado de perfil bajo y suela de caucho con círculo de pivote. Fácil de combinar y de limpiar.",
+      "badge": "ALTA ROTACIÓN",
+      "originalPriceCop": 679950,
+      "discountPercent": 0,
+      "discountPriceCop": null,
+      "finalPriceCop": 679950,
+      "hasDiscount": false,
+      "images": {
+        "basePath": "/assets/products/nike-dunk-low-retro-panda/",
+        "files": [
+          "nike-dunk-low-retro-panda-1.960.webp",
+          "nike-dunk-low-retro-panda-2.960.webp",
+          "nike-dunk-low-retro-panda-3.960.webp",
+          "nike-dunk-low-retro-panda-4.960.webp"
+        ],
+        "aspect": "4/5",
+        "ready": true
+      },
+      "availableSizes": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "styleTags": [
+        "retro",
+        "basquet",
+        "urbano",
+        "bicolor",
+        "skate"
+      ],
+      "model3dReady": true,
+      "model3dUrl": "/assets/models/nike-dunk-low-retro-panda.glb",
+      "isActive": true,
+      "materialSpecs": {
+        "upper": "Cuero con paneles bicolor",
+        "lining": "Textil acolchado",
+        "midsole": "Espuma de poliuretano",
+        "outsole": "Caucho con patrón pivote",
+        "closure": "Cordones planos",
+        "fit": "TRUE_TO_SIZE",
+        "weightGrams": 450,
+        "care": [
+          "Limpiar con paño húmedo",
+          "No usar lavadora"
+        ],
+        "palette": {
+          "upper": "#FFFFFF",
+          "accent": "#111111",
+          "sole": "#F4F4F0"
+        },
+        "hotspots": [
+          {
+            "id": "upper",
+            "label": "Cuero con paneles bicolor",
+            "position": [
+              0.02,
+              0.06,
+              0.05
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "midsole",
+            "label": "Espuma de poliuretano",
+            "position": [
+              -0.09,
+              0.015,
+              0.04
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "outsole",
+            "label": "Caucho con patrón pivote",
+            "position": [
+              0,
+              -0.01,
+              0
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ]
+          }
+        ]
+      },
+      "variants": [
+        {
+          "id": "nike-dunk-low-retro-panda-36",
+          "sku": "DNK-36",
+          "sizeEu": 36,
+          "stock": 5,
+          "inStock": true
+        },
+        {
+          "id": "nike-dunk-low-retro-panda-37",
+          "sku": "DNK-37",
+          "sizeEu": 37,
+          "stock": 6,
+          "inStock": true
+        },
+        {
+          "id": "nike-dunk-low-retro-panda-38",
+          "sku": "DNK-38",
+          "sizeEu": 38,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "nike-dunk-low-retro-panda-39",
+          "sku": "DNK-39",
+          "sizeEu": 39,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "nike-dunk-low-retro-panda-40",
+          "sku": "DNK-40",
+          "sizeEu": 40,
+          "stock": 5,
+          "inStock": true
+        },
+        {
+          "id": "nike-dunk-low-retro-panda-41",
+          "sku": "DNK-41",
+          "sizeEu": 41,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "nike-dunk-low-retro-panda-42",
+          "sku": "DNK-42",
+          "sizeEu": 42,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "nike-dunk-low-retro-panda-43",
+          "sku": "DNK-43",
+          "sizeEu": 43,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "nike-dunk-low-retro-panda-44",
+          "sku": "DNK-44",
+          "sizeEu": 44,
+          "stock": 5,
+          "inStock": true
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000103",
+      "slug": "air-jordan-1-low",
+      "name": "Air Jordan 1 Low (Blanco / Azul marino)",
+      "brand": "Jordan",
+      "brandSlug": "jordan",
+      "modelCode": "AJ1L",
+      "category": "SNEAKERS",
+      "silhouette": "LOW",
+      "colorway": "Blanco / Azul marino",
+      "shortDescription": "El primer Jordan en versión de caña baja: mismas líneas de cancha de 1985, más fácil de llevar con todo.",
+      "description": "Cuero con paneles en contraste, logo Wings en el talón y unidad de amortiguación encapsulada en el talón. Suela de caucho con círculo de pivote.",
+      "badge": "PREMIUM",
+      "originalPriceCop": 699950,
+      "discountPercent": 0,
+      "discountPriceCop": null,
+      "finalPriceCop": 699950,
+      "hasDiscount": false,
+      "images": {
+        "basePath": "/assets/products/air-jordan-1-low/",
+        "files": [
+          "air-jordan-1-low-1.960.webp"
+        ],
+        "aspect": "4/5",
+        "ready": true
+      },
+      "availableSizes": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "styleTags": [
+        "basquet",
+        "retro",
+        "cuero",
+        "premium"
+      ],
+      "model3dReady": true,
+      "model3dUrl": "/assets/models/air-jordan-1-low.glb",
+      "isActive": true,
+      "materialSpecs": {
+        "upper": "Cuero con paneles en contraste",
+        "lining": "Textil acolchado",
+        "midsole": "Espuma con unidad Air en el talón",
+        "outsole": "Caucho con círculo de pivote",
+        "closure": "Cordones planos",
+        "fit": "TRUE_TO_SIZE",
+        "weightGrams": 430,
+        "care": [
+          "Limpiar con paño húmedo",
+          "No usar lavadora"
+        ],
+        "palette": {
+          "upper": "#FFFFFF",
+          "accent": "#1F2A44",
+          "sole": "#F1F1EF"
+        },
+        "hotspots": [
+          {
+            "id": "upper",
+            "label": "Cuero con paneles en contraste",
+            "position": [
+              0.02,
+              0.06,
+              0.05
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "midsole",
+            "label": "Espuma con unidad Air en el talón",
+            "position": [
+              -0.09,
+              0.015,
+              0.04
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "outsole",
+            "label": "Caucho con círculo de pivote",
+            "position": [
+              0,
+              -0.01,
+              0
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ]
+          }
+        ]
+      },
+      "variants": [
+        {
+          "id": "air-jordan-1-low-36",
+          "sku": "AJ1L-36",
+          "sizeEu": 36,
+          "stock": 6,
+          "inStock": true
+        },
+        {
+          "id": "air-jordan-1-low-37",
+          "sku": "AJ1L-37",
+          "sizeEu": 37,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "air-jordan-1-low-38",
+          "sku": "AJ1L-38",
+          "sizeEu": 38,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "air-jordan-1-low-39",
+          "sku": "AJ1L-39",
+          "sizeEu": 39,
+          "stock": 5,
+          "inStock": true
+        },
+        {
+          "id": "air-jordan-1-low-40",
+          "sku": "AJ1L-40",
+          "sizeEu": 40,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "air-jordan-1-low-41",
+          "sku": "AJ1L-41",
+          "sizeEu": 41,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "air-jordan-1-low-42",
+          "sku": "AJ1L-42",
+          "sizeEu": 42,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "air-jordan-1-low-43",
+          "sku": "AJ1L-43",
+          "sizeEu": 43,
+          "stock": 5,
+          "inStock": true
+        },
+        {
+          "id": "air-jordan-1-low-44",
+          "sku": "AJ1L-44",
+          "sizeEu": 44,
+          "stock": 6,
+          "inStock": true
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000104",
+      "slug": "vans-old-skool",
+      "name": "Vans Old Skool (Negro / Blanco)",
+      "brand": "Vans",
+      "brandSlug": "vans",
+      "modelCode": "OSK",
+      "category": "SNEAKERS",
+      "silhouette": "LOW",
+      "colorway": "Negro / Blanco",
+      "shortDescription": "Lona y gamuza resistentes, la franja lateral en contraste y suela vulcanizada de waffle para sentir la tabla.",
+      "description": "Capellada de lona con refuerzos de gamuza, cuello acolchado y suela vulcanizada con patrón waffle. Pensado para patinar y para el uso diario.",
+      "badge": "SKATE",
+      "originalPriceCop": 329900,
+      "discountPercent": 0,
+      "discountPriceCop": null,
+      "finalPriceCop": 329900,
+      "hasDiscount": false,
+      "images": {
+        "basePath": "/assets/products/vans-old-skool/",
+        "files": [
+          "vans-old-skool-1.960.webp",
+          "vans-old-skool-2.960.webp",
+          "vans-old-skool-3.960.webp",
+          "vans-old-skool-4.960.webp"
+        ],
+        "aspect": "4/5",
+        "ready": true
+      },
+      "availableSizes": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "styleTags": [
+        "skate",
+        "clasico",
+        "lona",
+        "gamuza"
+      ],
+      "model3dReady": true,
+      "model3dUrl": "/assets/models/vans-old-skool.glb",
+      "isActive": true,
+      "materialSpecs": {
+        "upper": "Lona y gamuza",
+        "lining": "Textil",
+        "midsole": "Plantilla acolchada",
+        "outsole": "Caucho vulcanizado con patrón waffle",
+        "closure": "Cordones planos",
+        "fit": "TRUE_TO_SIZE",
+        "weightGrams": 420,
+        "care": [
+          "Cepillo para gamuza en seco",
+          "Evitar el agua y el calor directo"
+        ],
+        "palette": {
+          "upper": "#1B1B1B",
+          "accent": "#FFFFFF",
+          "sole": "#F4F1EA"
+        },
+        "hotspots": [
+          {
+            "id": "upper",
+            "label": "Lona y gamuza",
+            "position": [
+              0.02,
+              0.06,
+              0.05
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "midsole",
+            "label": "Plantilla acolchada",
+            "position": [
+              -0.09,
+              0.015,
+              0.04
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "outsole",
+            "label": "Caucho vulcanizado con patrón waffle",
+            "position": [
+              0,
+              -0.01,
+              0
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ]
+          }
+        ]
+      },
+      "variants": [
+        {
+          "id": "vans-old-skool-36",
+          "sku": "OSK-36",
+          "sizeEu": 36,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "vans-old-skool-37",
+          "sku": "OSK-37",
+          "sizeEu": 37,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "vans-old-skool-38",
+          "sku": "OSK-38",
+          "sizeEu": 38,
+          "stock": 5,
+          "inStock": true
+        },
+        {
+          "id": "vans-old-skool-39",
+          "sku": "OSK-39",
+          "sizeEu": 39,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "vans-old-skool-40",
+          "sku": "OSK-40",
+          "sizeEu": 40,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "vans-old-skool-41",
+          "sku": "OSK-41",
+          "sizeEu": 41,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "vans-old-skool-42",
+          "sku": "OSK-42",
+          "sizeEu": 42,
+          "stock": 5,
+          "inStock": true
+        },
+        {
+          "id": "vans-old-skool-43",
+          "sku": "OSK-43",
+          "sizeEu": 43,
+          "stock": 6,
+          "inStock": true
+        },
+        {
+          "id": "vans-old-skool-44",
+          "sku": "OSK-44",
+          "sizeEu": 44,
+          "stock": 3,
+          "inStock": true
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000105",
+      "slug": "adidas-samba-og-blanco-negro",
+      "name": "Adidas Samba OG (Blanco / Negro)",
+      "brand": "Adidas",
+      "brandSlug": "adidas",
+      "modelCode": "SMB",
+      "category": "SNEAKERS",
+      "silhouette": "LOW",
+      "colorway": "Blanco / Negro / Goma",
+      "shortDescription": "Perfil bajo de inspiración indoor con puntera en T de gamuza y suela de goma natural: el retro más pedido de la temporada.",
+      "description": "Cuero liso con puntera en T de gamuza, franjas laterales en contraste y suela de goma natural de buen agarre. Horma estrecha: si tienes el pie ancho, considera media talla más.",
+      "badge": "TENDENCIA",
+      "originalPriceCop": 499950,
+      "discountPercent": 0,
+      "discountPriceCop": null,
+      "finalPriceCop": 499950,
+      "hasDiscount": false,
+      "images": {
+        "basePath": "/assets/products/adidas-samba-og-blanco-negro/",
+        "files": [
+          "adidas-samba-og-blanco-negro-1.960.webp",
+          "adidas-samba-og-blanco-negro-2.960.webp",
+          "adidas-samba-og-blanco-negro-3.960.webp",
+          "adidas-samba-og-blanco-negro-4.960.webp"
+        ],
+        "aspect": "4/5",
+        "ready": true
+      },
+      "availableSizes": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "styleTags": [
+        "retro",
+        "gamuza",
+        "suela-de-goma",
+        "urbano"
+      ],
+      "model3dReady": true,
+      "model3dUrl": "/assets/models/adidas-samba-og-blanco-negro.glb",
+      "isActive": true,
+      "materialSpecs": {
+        "upper": "Cuero con puntera de gamuza T-toe",
+        "lining": "Textil",
+        "midsole": "EVA ligera",
+        "outsole": "Goma natural de agarre",
+        "closure": "Cordones planos",
+        "fit": "RUNS_SMALL",
+        "weightGrams": 380,
+        "care": [
+          "Cepillo para gamuza en seco",
+          "Evitar el agua y el calor directo"
+        ],
+        "palette": {
+          "upper": "#FFFFFF",
+          "accent": "#111111",
+          "sole": "#C9A878"
+        },
+        "hotspots": [
+          {
+            "id": "upper",
+            "label": "Cuero con puntera de gamuza T-toe",
+            "position": [
+              0.02,
+              0.06,
+              0.05
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "midsole",
+            "label": "EVA ligera",
+            "position": [
+              -0.09,
+              0.015,
+              0.04
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "outsole",
+            "label": "Goma natural de agarre",
+            "position": [
+              0,
+              -0.01,
+              0
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ]
+          }
+        ]
+      },
+      "variants": [
+        {
+          "id": "adidas-samba-og-blanco-negro-36",
+          "sku": "SMB-36",
+          "sizeEu": 36,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "adidas-samba-og-blanco-negro-37",
+          "sku": "SMB-37",
+          "sizeEu": 37,
+          "stock": 5,
+          "inStock": true
+        },
+        {
+          "id": "adidas-samba-og-blanco-negro-38",
+          "sku": "SMB-38",
+          "sizeEu": 38,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "adidas-samba-og-blanco-negro-39",
+          "sku": "SMB-39",
+          "sizeEu": 39,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "adidas-samba-og-blanco-negro-40",
+          "sku": "SMB-40",
+          "sizeEu": 40,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "adidas-samba-og-blanco-negro-41",
+          "sku": "SMB-41",
+          "sizeEu": 41,
+          "stock": 5,
+          "inStock": true
+        },
+        {
+          "id": "adidas-samba-og-blanco-negro-42",
+          "sku": "SMB-42",
+          "sizeEu": 42,
+          "stock": 6,
+          "inStock": true
+        },
+        {
+          "id": "adidas-samba-og-blanco-negro-43",
+          "sku": "SMB-43",
+          "sizeEu": 43,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "adidas-samba-og-blanco-negro-44",
+          "sku": "SMB-44",
+          "sizeEu": 44,
+          "stock": 4,
+          "inStock": true
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000106",
+      "slug": "converse-chuck-taylor-all-star-clasico",
+      "name": "Converse Chuck Taylor All Star (Bota / Clásico)",
+      "brand": "Converse",
+      "brandSlug": "converse",
+      "modelCode": "CTA",
+      "category": "SNEAKERS",
+      "silhouette": "HIGH",
+      "colorway": "Blanco",
+      "shortDescription": "La bota de lona de siempre: puntera de goma, ojales metálicos y un perfil alto que funciona con cualquier estilo.",
+      "description": "Lona de algodón, puntera y franja de caucho vulcanizado, parche circular en el tobillo y plantilla acolchada. Talla algo grande: si dudas, elige media talla menos.",
+      "badge": "ATEMPORAL",
+      "originalPriceCop": 299900,
+      "discountPercent": 15,
+      "discountPriceCop": 254900,
+      "finalPriceCop": 254900,
+      "hasDiscount": true,
+      "images": {
+        "basePath": "/assets/products/converse-chuck-taylor-all-star-clasico/",
+        "files": [
+          "converse-chuck-taylor-all-star-clasico-1.960.webp",
+          "converse-chuck-taylor-all-star-clasico-2.960.webp",
+          "converse-chuck-taylor-all-star-clasico-3.960.webp",
+          "converse-chuck-taylor-all-star-clasico-4.960.webp"
+        ],
+        "aspect": "4/5",
+        "ready": true
+      },
+      "availableSizes": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "styleTags": [
+        "lona",
+        "atemporal",
+        "cana-alta",
+        "clasico"
+      ],
+      "model3dReady": true,
+      "model3dUrl": "/assets/models/converse-chuck-taylor-all-star-clasico.glb",
+      "isActive": true,
+      "materialSpecs": {
+        "upper": "Lona de algodón",
+        "lining": "Textil",
+        "midsole": "Plantilla acolchada",
+        "outsole": "Caucho vulcanizado",
+        "closure": "Cordones planos",
+        "fit": "RUNS_LARGE",
+        "weightGrams": 620,
+        "care": [
+          "Lavar a mano con jabón neutro",
+          "Secar a la sombra"
+        ],
+        "palette": {
+          "upper": "#F7F7F5",
+          "accent": "#1B1B1B",
+          "sole": "#F4F1EA"
+        },
+        "hotspots": [
+          {
+            "id": "upper",
+            "label": "Lona de algodón",
+            "position": [
+              0.02,
+              0.06,
+              0.05
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "midsole",
+            "label": "Plantilla acolchada",
+            "position": [
+              -0.09,
+              0.015,
+              0.04
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "outsole",
+            "label": "Caucho vulcanizado",
+            "position": [
+              0,
+              -0.01,
+              0
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ]
+          }
+        ]
+      },
+      "variants": [
+        {
+          "id": "converse-chuck-taylor-all-star-clasico-36",
+          "sku": "CTA-36",
+          "sizeEu": 36,
+          "stock": 5,
+          "inStock": true
+        },
+        {
+          "id": "converse-chuck-taylor-all-star-clasico-37",
+          "sku": "CTA-37",
+          "sizeEu": 37,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "converse-chuck-taylor-all-star-clasico-38",
+          "sku": "CTA-38",
+          "sizeEu": 38,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "converse-chuck-taylor-all-star-clasico-39",
+          "sku": "CTA-39",
+          "sizeEu": 39,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "converse-chuck-taylor-all-star-clasico-40",
+          "sku": "CTA-40",
+          "sizeEu": 40,
+          "stock": 5,
+          "inStock": true
+        },
+        {
+          "id": "converse-chuck-taylor-all-star-clasico-41",
+          "sku": "CTA-41",
+          "sizeEu": 41,
+          "stock": 6,
+          "inStock": true
+        },
+        {
+          "id": "converse-chuck-taylor-all-star-clasico-42",
+          "sku": "CTA-42",
+          "sizeEu": 42,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "converse-chuck-taylor-all-star-clasico-43",
+          "sku": "CTA-43",
+          "sizeEu": 43,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "converse-chuck-taylor-all-star-clasico-44",
+          "sku": "CTA-44",
+          "sizeEu": 44,
+          "stock": 0,
+          "inStock": false
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000107",
+      "slug": "adidas-stan-smith",
+      "name": "Adidas Stan Smith (Blanco / Verde)",
+      "brand": "Adidas",
+      "brandSlug": "adidas",
+      "modelCode": "STS",
+      "category": "SNEAKERS",
+      "silhouette": "LOW",
+      "colorway": "Blanco / Verde",
+      "shortDescription": "Líneas limpias de tenis, perforaciones laterales y el talón verde: el blanco minimalista que nunca pasa de moda.",
+      "description": "Capellada lisa con tres hileras de perforaciones en lugar de franjas, talón en verde y suela de caucho delgada. Pensado para uso diario.",
+      "badge": "CLÁSICO",
+      "originalPriceCop": 549950,
+      "discountPercent": 0,
+      "discountPriceCop": null,
+      "finalPriceCop": 549950,
+      "hasDiscount": false,
+      "images": {
+        "basePath": "/assets/products/adidas-stan-smith/",
+        "files": [
+          "adidas-stan-smith-1.960.webp",
+          "adidas-stan-smith-2.960.webp",
+          "adidas-stan-smith-3.960.webp",
+          "adidas-stan-smith-4.960.webp"
+        ],
+        "aspect": "4/5",
+        "ready": true
+      },
+      "availableSizes": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "styleTags": [
+        "clasico",
+        "tenis",
+        "blanco",
+        "minimalista"
+      ],
+      "model3dReady": true,
+      "model3dUrl": "/assets/models/adidas-stan-smith.glb",
+      "isActive": true,
+      "materialSpecs": {
+        "upper": "Capellada lisa con perforaciones laterales",
+        "lining": "Textil",
+        "midsole": "Plantilla acolchada",
+        "outsole": "Caucho de perfil delgado",
+        "closure": "Cordones planos",
+        "fit": "TRUE_TO_SIZE",
+        "weightGrams": 420,
+        "care": [
+          "Limpiar con paño húmedo",
+          "No usar lavadora"
+        ],
+        "palette": {
+          "upper": "#FFFFFF",
+          "accent": "#1F6B4A",
+          "sole": "#F1F1EF"
+        },
+        "hotspots": [
+          {
+            "id": "upper",
+            "label": "Capellada lisa con perforaciones laterales",
+            "position": [
+              0.02,
+              0.06,
+              0.05
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "midsole",
+            "label": "Plantilla acolchada",
+            "position": [
+              -0.09,
+              0.015,
+              0.04
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "outsole",
+            "label": "Caucho de perfil delgado",
+            "position": [
+              0,
+              -0.01,
+              0
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ]
+          }
+        ]
+      },
+      "variants": [
+        {
+          "id": "adidas-stan-smith-36",
+          "sku": "STS-36",
+          "sizeEu": 36,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "adidas-stan-smith-37",
+          "sku": "STS-37",
+          "sizeEu": 37,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "adidas-stan-smith-38",
+          "sku": "STS-38",
+          "sizeEu": 38,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "adidas-stan-smith-39",
+          "sku": "STS-39",
+          "sizeEu": 39,
+          "stock": 5,
+          "inStock": true
+        },
+        {
+          "id": "adidas-stan-smith-40",
+          "sku": "STS-40",
+          "sizeEu": 40,
+          "stock": 6,
+          "inStock": true
+        },
+        {
+          "id": "adidas-stan-smith-41",
+          "sku": "STS-41",
+          "sizeEu": 41,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "adidas-stan-smith-42",
+          "sku": "STS-42",
+          "sizeEu": 42,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "adidas-stan-smith-43",
+          "sku": "STS-43",
+          "sizeEu": 43,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "adidas-stan-smith-44",
+          "sku": "STS-44",
+          "sizeEu": 44,
+          "stock": 6,
+          "inStock": true
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000108",
+      "slug": "new-balance-550",
+      "name": "New Balance 550 (Blanco / Burdeos)",
+      "brand": "New Balance",
+      "brandSlug": "new-balance",
+      "modelCode": "550",
+      "category": "SNEAKERS",
+      "silhouette": "LOW",
+      "colorway": "Blanco / Burdeos",
+      "shortDescription": "Baloncesto de finales de los 80 rescatado del archivo: cuero blanco, detalles en burdeos y una suela firme.",
+      "description": "Cuero con perforaciones en la puntera, logo N en contraste y cuello acolchado. Mediasuela de goma EVA y suela de caucho en espiga.",
+      "badge": "BESTSELLER",
+      "originalPriceCop": 649900,
+      "discountPercent": 0,
+      "discountPriceCop": null,
+      "finalPriceCop": 649900,
+      "hasDiscount": false,
+      "images": {
+        "basePath": "/assets/products/new-balance-550/",
+        "files": [
+          "new-balance-550-1.960.webp",
+          "new-balance-550-2.960.webp",
+          "new-balance-550-3.960.webp",
+          "new-balance-550-4.960.webp"
+        ],
+        "aspect": "4/5",
+        "ready": true
+      },
+      "availableSizes": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "styleTags": [
+        "retro",
+        "basquet",
+        "cuero",
+        "limpio"
+      ],
+      "model3dReady": true,
+      "model3dUrl": "/assets/models/new-balance-550.glb",
+      "isActive": true,
+      "materialSpecs": {
+        "upper": "Cuero con detalles perforados",
+        "lining": "Textil",
+        "midsole": "Espuma EVA",
+        "outsole": "Caucho con patrón de espiga",
+        "closure": "Cordones planos",
+        "fit": "TRUE_TO_SIZE",
+        "weightGrams": 490,
+        "care": [
+          "Limpiar con paño húmedo",
+          "No usar lavadora"
+        ],
+        "palette": {
+          "upper": "#FFFFFF",
+          "accent": "#7A1F2B",
+          "sole": "#F1F1EF"
+        },
+        "hotspots": [
+          {
+            "id": "upper",
+            "label": "Cuero con detalles perforados",
+            "position": [
+              0.02,
+              0.06,
+              0.05
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "midsole",
+            "label": "Espuma EVA",
+            "position": [
+              -0.09,
+              0.015,
+              0.04
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "outsole",
+            "label": "Caucho con patrón de espiga",
+            "position": [
+              0,
+              -0.01,
+              0
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ]
+          }
+        ]
+      },
+      "variants": [
+        {
+          "id": "new-balance-550-36",
+          "sku": "550-36",
+          "sizeEu": 36,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "new-balance-550-37",
+          "sku": "550-37",
+          "sizeEu": 37,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "new-balance-550-38",
+          "sku": "550-38",
+          "sizeEu": 38,
+          "stock": 5,
+          "inStock": true
+        },
+        {
+          "id": "new-balance-550-39",
+          "sku": "550-39",
+          "sizeEu": 39,
+          "stock": 6,
+          "inStock": true
+        },
+        {
+          "id": "new-balance-550-40",
+          "sku": "550-40",
+          "sizeEu": 40,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "new-balance-550-41",
+          "sku": "550-41",
+          "sizeEu": 41,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "new-balance-550-42",
+          "sku": "550-42",
+          "sizeEu": 42,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "new-balance-550-43",
+          "sku": "550-43",
+          "sizeEu": 43,
+          "stock": 6,
+          "inStock": true
+        },
+        {
+          "id": "new-balance-550-44",
+          "sku": "550-44",
+          "sizeEu": 44,
+          "stock": 3,
+          "inStock": true
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000109",
+      "slug": "new-balance-530",
+      "name": "New Balance 530 (Blanco / Plata)",
+      "brand": "New Balance",
+      "brandSlug": "new-balance",
+      "modelCode": "530",
+      "category": "SNEAKERS",
+      "silhouette": "LOW",
+      "colorway": "Blanco / Plata",
+      "shortDescription": "Running de los 2000 con malla transpirable y detalles metálicos: ligero, acolchado y fácil de llevar todo el día.",
+      "description": "Malla con refuerzos sintéticos, amortiguación ABZORB en la mediasuela y suela de caucho con buen agarre. Silueta retro de running con comodidad actual.",
+      "badge": "CONFORT",
+      "originalPriceCop": 529900,
+      "discountPercent": 12,
+      "discountPriceCop": 466300,
+      "finalPriceCop": 466300,
+      "hasDiscount": true,
+      "images": {
+        "basePath": "/assets/products/new-balance-530/",
+        "files": [
+          "new-balance-530-1.960.webp",
+          "new-balance-530-2.960.webp",
+          "new-balance-530-3.960.webp",
+          "new-balance-530-4.960.webp"
+        ],
+        "aspect": "4/5",
+        "ready": true
+      },
+      "availableSizes": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "styleTags": [
+        "retro",
+        "running",
+        "malla",
+        "confort"
+      ],
+      "model3dReady": true,
+      "model3dUrl": "/assets/models/new-balance-530.glb",
+      "isActive": true,
+      "materialSpecs": {
+        "upper": "Malla con refuerzos sintéticos",
+        "lining": "Textil",
+        "midsole": "Amortiguación ABZORB",
+        "outsole": "Caucho con patrón de tracción",
+        "closure": "Cordones planos",
+        "fit": "TRUE_TO_SIZE",
+        "weightGrams": 360,
+        "care": [
+          "Limpiar con paño húmedo",
+          "No usar lavadora"
+        ],
+        "palette": {
+          "upper": "#E9EBEE",
+          "accent": "#9AA3AD",
+          "sole": "#F4F4F2"
+        },
+        "hotspots": [
+          {
+            "id": "upper",
+            "label": "Malla con refuerzos sintéticos",
+            "position": [
+              0.02,
+              0.06,
+              0.05
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "midsole",
+            "label": "Amortiguación ABZORB",
+            "position": [
+              -0.09,
+              0.015,
+              0.04
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "outsole",
+            "label": "Caucho con patrón de tracción",
+            "position": [
+              0,
+              -0.01,
+              0
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ]
+          }
+        ]
+      },
+      "variants": [
+        {
+          "id": "new-balance-530-36",
+          "sku": "530-36",
+          "sizeEu": 36,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "new-balance-530-37",
+          "sku": "530-37",
+          "sizeEu": 37,
+          "stock": 5,
+          "inStock": true
+        },
+        {
+          "id": "new-balance-530-38",
+          "sku": "530-38",
+          "sizeEu": 38,
+          "stock": 6,
+          "inStock": true
+        },
+        {
+          "id": "new-balance-530-39",
+          "sku": "530-39",
+          "sizeEu": 39,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "new-balance-530-40",
+          "sku": "530-40",
+          "sizeEu": 40,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "new-balance-530-41",
+          "sku": "530-41",
+          "sizeEu": 41,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "new-balance-530-42",
+          "sku": "530-42",
+          "sizeEu": 42,
+          "stock": 6,
+          "inStock": true
+        },
+        {
+          "id": "new-balance-530-43",
+          "sku": "530-43",
+          "sizeEu": 43,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "new-balance-530-44",
+          "sku": "530-44",
+          "sizeEu": 44,
+          "stock": 4,
+          "inStock": true
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000110",
+      "slug": "adidas-campus-00s",
+      "name": "Adidas Campus 00s (Café / Blanco)",
+      "brand": "Adidas",
+      "brandSlug": "adidas",
+      "modelCode": "C00S",
+      "category": "SNEAKERS",
+      "silhouette": "LOW",
+      "colorway": "Café / Blanco",
+      "shortDescription": "Gamuza suave con proporciones voluminosas de los 2000: lengüeta gruesa, cordones anchos y suela de caucho.",
+      "description": "Capellada de gamuza con franjas laterales en contraste, lengüeta acolchada y suela de caucho en tono crudo. Estética skate de principios de siglo.",
+      "badge": "NUEVO DROP",
+      "originalPriceCop": 499950,
+      "discountPercent": 0,
+      "discountPriceCop": null,
+      "finalPriceCop": 499950,
+      "hasDiscount": false,
+      "images": {
+        "basePath": "/assets/products/adidas-campus-00s/",
+        "files": [
+          "adidas-campus-00s-1.960.webp",
+          "adidas-campus-00s-2.960.webp",
+          "adidas-campus-00s-3.960.webp",
+          "adidas-campus-00s-4.960.webp"
+        ],
+        "aspect": "4/5",
+        "ready": true
+      },
+      "availableSizes": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "styleTags": [
+        "skate",
+        "gamuza",
+        "y2k",
+        "retro"
+      ],
+      "model3dReady": true,
+      "model3dUrl": "/assets/models/adidas-campus-00s.glb",
+      "isActive": true,
+      "materialSpecs": {
+        "upper": "Gamuza",
+        "lining": "Textil",
+        "midsole": "EVA con suela de perfil grueso",
+        "outsole": "Caucho con patrón de ondas",
+        "closure": "Cordones anchos",
+        "fit": "TRUE_TO_SIZE",
+        "weightGrams": 520,
+        "care": [
+          "Cepillo para gamuza en seco",
+          "Evitar el agua y el calor directo"
+        ],
+        "palette": {
+          "upper": "#7A4A2E",
+          "accent": "#F4F1EA",
+          "sole": "#EDE6D8"
+        },
+        "hotspots": [
+          {
+            "id": "upper",
+            "label": "Gamuza",
+            "position": [
+              0.02,
+              0.06,
+              0.05
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "midsole",
+            "label": "EVA con suela de perfil grueso",
+            "position": [
+              -0.09,
+              0.015,
+              0.04
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "outsole",
+            "label": "Caucho con patrón de ondas",
+            "position": [
+              0,
+              -0.01,
+              0
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ]
+          }
+        ]
+      },
+      "variants": [
+        {
+          "id": "adidas-campus-00s-36",
+          "sku": "C00S-36",
+          "sizeEu": 36,
+          "stock": 5,
+          "inStock": true
+        },
+        {
+          "id": "adidas-campus-00s-37",
+          "sku": "C00S-37",
+          "sizeEu": 37,
+          "stock": 6,
+          "inStock": true
+        },
+        {
+          "id": "adidas-campus-00s-38",
+          "sku": "C00S-38",
+          "sizeEu": 38,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "adidas-campus-00s-39",
+          "sku": "C00S-39",
+          "sizeEu": 39,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "adidas-campus-00s-40",
+          "sku": "C00S-40",
+          "sizeEu": 40,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "adidas-campus-00s-41",
+          "sku": "C00S-41",
+          "sizeEu": 41,
+          "stock": 6,
+          "inStock": true
+        },
+        {
+          "id": "adidas-campus-00s-42",
+          "sku": "C00S-42",
+          "sizeEu": 42,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "adidas-campus-00s-43",
+          "sku": "C00S-43",
+          "sizeEu": 43,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "adidas-campus-00s-44",
+          "sku": "C00S-44",
+          "sizeEu": 44,
+          "stock": 5,
+          "inStock": true
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000111",
+      "slug": "puma-suede-xl",
+      "name": "Puma Suede XL",
+      "brand": "Puma",
+      "brandSlug": "puma",
+      "modelCode": "SXL",
+      "category": "SNEAKERS",
+      "silhouette": "LOW",
+      "colorway": "Negro / Blanco",
+      "shortDescription": "Versión robusta del Suede: gamuza, lengüeta y cuello más acolchados y cordones anchos para un volumen streetwear.",
+      "description": "Gamuza con la franja Formstrip en contraste, cuello acolchado y suela de caucho más gruesa que la versión clásica.",
+      "badge": "STREETWEAR",
+      "originalPriceCop": 449900,
+      "discountPercent": 12,
+      "discountPriceCop": 395900,
+      "finalPriceCop": 395900,
+      "hasDiscount": true,
+      "images": {
+        "basePath": "/assets/products/puma-suede-xl/",
+        "files": [
+          "puma-suede-xl-1.960.webp",
+          "puma-suede-xl-2.960.webp",
+          "puma-suede-xl-3.960.webp",
+          "puma-suede-xl-4.960.webp"
+        ],
+        "aspect": "4/5",
+        "ready": true
+      },
+      "availableSizes": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "styleTags": [
+        "gamuza",
+        "streetwear",
+        "volumen",
+        "retro"
+      ],
+      "model3dReady": true,
+      "model3dUrl": "/assets/models/puma-suede-xl.glb",
+      "isActive": true,
+      "materialSpecs": {
+        "upper": "Gamuza",
+        "lining": "Textil",
+        "midsole": "EVA moldeada de perfil voluminoso",
+        "outsole": "Caucho con patrón de espiga",
+        "closure": "Cordones anchos",
+        "fit": "TRUE_TO_SIZE",
+        "weightGrams": 540,
+        "care": [
+          "Cepillo para gamuza en seco",
+          "Evitar el agua y el calor directo"
+        ],
+        "palette": {
+          "upper": "#1B1B1B",
+          "accent": "#FFFFFF",
+          "sole": "#F1F1EF"
+        },
+        "hotspots": [
+          {
+            "id": "upper",
+            "label": "Gamuza",
+            "position": [
+              0.02,
+              0.06,
+              0.05
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "midsole",
+            "label": "EVA moldeada de perfil voluminoso",
+            "position": [
+              -0.09,
+              0.015,
+              0.04
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "outsole",
+            "label": "Caucho con patrón de espiga",
+            "position": [
+              0,
+              -0.01,
+              0
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ]
+          }
+        ]
+      },
+      "variants": [
+        {
+          "id": "puma-suede-xl-36",
+          "sku": "SXL-36",
+          "sizeEu": 36,
+          "stock": 6,
+          "inStock": true
+        },
+        {
+          "id": "puma-suede-xl-37",
+          "sku": "SXL-37",
+          "sizeEu": 37,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "puma-suede-xl-38",
+          "sku": "SXL-38",
+          "sizeEu": 38,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "puma-suede-xl-39",
+          "sku": "SXL-39",
+          "sizeEu": 39,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "puma-suede-xl-40",
+          "sku": "SXL-40",
+          "sizeEu": 40,
+          "stock": 6,
+          "inStock": true
+        },
+        {
+          "id": "puma-suede-xl-41",
+          "sku": "SXL-41",
+          "sizeEu": 41,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "puma-suede-xl-42",
+          "sku": "SXL-42",
+          "sizeEu": 42,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "puma-suede-xl-43",
+          "sku": "SXL-43",
+          "sizeEu": 43,
+          "stock": 5,
+          "inStock": true
+        },
+        {
+          "id": "puma-suede-xl-44",
+          "sku": "SXL-44",
+          "sizeEu": 44,
+          "stock": 6,
+          "inStock": true
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000112",
+      "slug": "adidas-handball-spezial",
+      "name": "Adidas Handball Spezial (Negro / Goma)",
+      "brand": "Adidas",
+      "brandSlug": "adidas",
+      "modelCode": "HBS",
+      "category": "SNEAKERS",
+      "silhouette": "LOW",
+      "colorway": "Negro / Blanco / Goma",
+      "shortDescription": "Nació en las canchas de balonmano de los 70: gamuza, franjas blancas y suela de goma para un perfil bajo y estilizado.",
+      "description": "Capellada de gamuza con franjas en contraste, lengüeta corta y suela de goma natural. Horma ajustada y perfil delgado.",
+      "badge": "TENDENCIA",
+      "originalPriceCop": 549950,
+      "discountPercent": 0,
+      "discountPriceCop": null,
+      "finalPriceCop": 549950,
+      "hasDiscount": false,
+      "images": {
+        "basePath": "/assets/products/adidas-handball-spezial/",
+        "files": [
+          "adidas-handball-spezial-1.960.webp"
+        ],
+        "aspect": "4/5",
+        "ready": true
+      },
+      "availableSizes": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "styleTags": [
+        "retro",
+        "gamuza",
+        "suela-de-goma",
+        "clasico"
+      ],
+      "model3dReady": true,
+      "model3dUrl": "/assets/models/adidas-handball-spezial.glb",
+      "isActive": true,
+      "materialSpecs": {
+        "upper": "Gamuza",
+        "lining": "Textil",
+        "midsole": "EVA ligera",
+        "outsole": "Goma natural",
+        "closure": "Cordones planos",
+        "fit": "TRUE_TO_SIZE",
+        "weightGrams": 360,
+        "care": [
+          "Cepillo para gamuza en seco",
+          "Evitar el agua y el calor directo"
+        ],
+        "palette": {
+          "upper": "#1B1B1B",
+          "accent": "#FFFFFF",
+          "sole": "#A87A4F"
+        },
+        "hotspots": [
+          {
+            "id": "upper",
+            "label": "Gamuza",
+            "position": [
+              0.02,
+              0.06,
+              0.05
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "midsole",
+            "label": "EVA ligera",
+            "position": [
+              -0.09,
+              0.015,
+              0.04
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "outsole",
+            "label": "Goma natural",
+            "position": [
+              0,
+              -0.01,
+              0
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ]
+          }
+        ]
+      },
+      "variants": [
+        {
+          "id": "adidas-handball-spezial-36",
+          "sku": "HBS-36",
+          "sizeEu": 36,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "adidas-handball-spezial-37",
+          "sku": "HBS-37",
+          "sizeEu": 37,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "adidas-handball-spezial-38",
+          "sku": "HBS-38",
+          "sizeEu": 38,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "adidas-handball-spezial-39",
+          "sku": "HBS-39",
+          "sizeEu": 39,
+          "stock": 6,
+          "inStock": true
+        },
+        {
+          "id": "adidas-handball-spezial-40",
+          "sku": "HBS-40",
+          "sizeEu": 40,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "adidas-handball-spezial-41",
+          "sku": "HBS-41",
+          "sizeEu": 41,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "adidas-handball-spezial-42",
+          "sku": "HBS-42",
+          "sizeEu": 42,
+          "stock": 5,
+          "inStock": true
+        },
+        {
+          "id": "adidas-handball-spezial-43",
+          "sku": "HBS-43",
+          "sizeEu": 43,
+          "stock": 6,
+          "inStock": true
+        },
+        {
+          "id": "adidas-handball-spezial-44",
+          "sku": "HBS-44",
+          "sizeEu": 44,
+          "stock": 3,
+          "inStock": true
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000113",
+      "slug": "air-jordan-4",
+      "name": "Air Jordan 4 Retro (White Cement)",
+      "brand": "Jordan",
+      "brandSlug": "jordan",
+      "modelCode": "AJ4",
+      "category": "SNEAKERS",
+      "silhouette": "MID",
+      "colorway": "Blanco / Gris cemento",
+      "shortDescription": "Alas laterales, malla en los paneles y la unidad Air visible: el Jordan de 1989 en su combinación blanco y cemento.",
+      "description": "Cuero con paneles de malla, alas de soporte para los cordones, detalles con estampado de cemento y unidad Air visible en el talón.",
+      "badge": "PREMIUM",
+      "originalPriceCop": 1219950,
+      "discountPercent": 0,
+      "discountPriceCop": null,
+      "finalPriceCop": 1219950,
+      "hasDiscount": false,
+      "images": {
+        "basePath": "/assets/products/air-jordan-4/",
+        "files": [
+          "air-jordan-4-1.960.webp",
+          "air-jordan-4-2.960.webp",
+          "air-jordan-4-3.960.webp",
+          "air-jordan-4-4.960.webp"
+        ],
+        "aspect": "4/5",
+        "ready": true
+      },
+      "availableSizes": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "styleTags": [
+        "basquet",
+        "retro",
+        "premium",
+        "cuero"
+      ],
+      "model3dReady": true,
+      "model3dUrl": "/assets/models/air-jordan-4.glb",
+      "isActive": true,
+      "materialSpecs": {
+        "upper": "Cuero con paneles de malla",
+        "lining": "Textil acolchado",
+        "midsole": "Poliuretano con unidad Air visible",
+        "outsole": "Caucho de tracción",
+        "closure": "Cordones con alas de soporte",
+        "fit": "TRUE_TO_SIZE",
+        "weightGrams": 600,
+        "care": [
+          "Limpiar con paño húmedo",
+          "No usar lavadora"
+        ],
+        "palette": {
+          "upper": "#F5F5F5",
+          "accent": "#8A8D91",
+          "sole": "#F1F1EF"
+        },
+        "hotspots": [
+          {
+            "id": "upper",
+            "label": "Cuero con paneles de malla",
+            "position": [
+              0.02,
+              0.06,
+              0.05
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "midsole",
+            "label": "Poliuretano con unidad Air visible",
+            "position": [
+              -0.09,
+              0.015,
+              0.04
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": "outsole",
+            "label": "Caucho de tracción",
+            "position": [
+              0,
+              -0.01,
+              0
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ]
+          }
+        ]
+      },
+      "variants": [
+        {
+          "id": "air-jordan-4-36",
+          "sku": "AJ4-36",
+          "sizeEu": 36,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "air-jordan-4-37",
+          "sku": "AJ4-37",
+          "sizeEu": 37,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "air-jordan-4-38",
+          "sku": "AJ4-38",
+          "sizeEu": 38,
+          "stock": 6,
+          "inStock": true
+        },
+        {
+          "id": "air-jordan-4-39",
+          "sku": "AJ4-39",
+          "sizeEu": 39,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "air-jordan-4-40",
+          "sku": "AJ4-40",
+          "sizeEu": 40,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "air-jordan-4-41",
+          "sku": "AJ4-41",
+          "sizeEu": 41,
+          "stock": 5,
+          "inStock": true
+        },
+        {
+          "id": "air-jordan-4-42",
+          "sku": "AJ4-42",
+          "sizeEu": 42,
+          "stock": 6,
+          "inStock": true
+        },
+        {
+          "id": "air-jordan-4-43",
+          "sku": "AJ4-43",
+          "sizeEu": 43,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "air-jordan-4-44",
+          "sku": "AJ4-44",
+          "sizeEu": 44,
+          "stock": 0,
+          "inStock": false
+        }
+      ]
+    }
+  ]
+}
