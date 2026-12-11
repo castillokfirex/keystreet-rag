@@ -64,7 +64,7 @@ La demo es el mismo frontend compilado en **modo demo** (`npm run build:demo`): 
       <img src="docs/screenshots/02-catalogo.png" alt="Catálogo editorial Key Street" width="100%" />
     </td>
     <td width="50%" align="center">
-      <strong>Ficha de producto, tallas EU y WhatsApp VIP</strong><br /><br />
+      <strong>Ficha de producto, tallas EU y pedido por WhatsApp</strong><br /><br />
       <img src="docs/screenshots/03-detalle.png" alt="Detalle de producto Key Street" width="100%" />
     </td>
   </tr>
@@ -76,6 +76,16 @@ La demo es el mismo frontend compilado en **modo demo** (`npm run build:demo`): 
     <td width="35%" align="center">
       <strong>Experiencia móvil responsive</strong><br /><br />
       <img src="docs/screenshots/05-catalogo-movil.png" alt="Catálogo en móvil" width="240" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <strong>Probador 3D con avatar personalizable</strong><br /><br />
+      <img src="docs/screenshots/06-probador-3d.png" alt="Probador 3D con avatar, piel, cabello y ropa" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <strong>Panel admin: PDF indexados y borrado verificado</strong><br /><br />
+      <img src="docs/screenshots/07-panel-admin.png" alt="Panel administrativo de documentos PDF" width="100%" />
     </td>
   </tr>
 </table>
