@@ -2,8 +2,9 @@
 /**
  * Genera las capturas del README en docs/screenshots/ con Playwright.
  * Requiere la app corriendo (por defecto https://localhost, o QA_BASE_URL).
+ * Con la demo (sin backend):  cd frontend; npm run dev:demo  y luego
  *
- *   QA_BASE_URL=http://localhost:5174 node scripts/take-screenshots.mjs
+ *   QA_BASE_URL=http://localhost:5173 node scripts/take-screenshots.mjs
  *
  * Se ejecuta desde la raíz del repo; usa el Playwright de frontend/node_modules.
  */
@@ -18,8 +19,14 @@ const BASE = process.env.QA_BASE_URL ?? "https://localhost";
 const OUT = path.resolve("docs", "screenshots");
 mkdirSync(OUT, { recursive: true });
 
+// En Windows usa la GPU real (D3D11): el probador 3D no alcanza a dibujar con
+// la GPU por software (SwiftShader) que se usa en Linux/CI.
+const gpuArgs =
+  process.platform === "win32"
+    ? ["--use-angle=d3d11", "--enable-gpu", "--ignore-gpu-blocklist"]
+    : ["--use-gl=angle", "--use-angle=swiftshader", "--ignore-gpu-blocklist"];
 const browser = await chromium.launch({
-  args: ["--use-gl=angle", "--use-angle=swiftshader", "--enable-webgl", "--ignore-gpu-blocklist", "--ignore-certificate-errors"],
+  args: [...gpuArgs, "--enable-webgl", "--ignore-certificate-errors"],
 });
 
 async function settle(page) {
@@ -35,6 +42,7 @@ async function settle(page) {
 // ---- Escritorio 1440 ----
 const desktop = await browser.newContext({ viewport: { width: 1440, height: 900 }, ignoreHTTPSErrors: true });
 const page = await desktop.newPage();
+page.setDefaultTimeout(120000);
 
 await page.goto(`${BASE}/`);
 await page.waitForSelector('[data-testid^="product-card-"]');
@@ -48,7 +56,7 @@ await page.evaluate(() => window.scrollTo(0, 360));
 await page.waitForTimeout(500);
 await page.screenshot({ path: path.join(OUT, "02-catalogo.png") });
 
-await page.goto(`${BASE}/producto/adidas-stan-smith`);
+await page.goto(`${BASE}/producto/adidas-samba-og-blanco-negro`);
 await page.waitForSelector("h1");
 await page.waitForTimeout(1200);
 await page.screenshot({ path: path.join(OUT, "03-detalle.png") });
@@ -62,11 +70,29 @@ await page.getByRole("button", { name: /Enviar pregunta a Kast/i }).click();
 await page.getByTestId("citation-list").first().waitFor({ timeout: 20000 }).catch(() => {});
 await page.waitForTimeout(1500);
 await page.screenshot({ path: path.join(OUT, "04-asistente-kast.png") });
+
+// Probador 3D a pantalla completa
+await page.goto(`${BASE}/producto/adidas-samba-og-blanco-negro/probador`);
+await page.waitForSelector("canvas", { timeout: 30000 }).catch(() => {});
+await page.waitForTimeout(4000);
+await page.screenshot({ path: path.join(OUT, "06-probador-3d.png"), timeout: 120000 });
+
+// Panel administrativo (en la demo usa la cuenta pública)
+if (process.env.QA_ADMIN_EMAIL && process.env.QA_ADMIN_PASSWORD) {
+  await page.goto(`${BASE}/admin/login`);
+  await page.getByLabel("Correo electrónico").fill(process.env.QA_ADMIN_EMAIL);
+  await page.getByLabel("Contraseña", { exact: true }).fill(process.env.QA_ADMIN_PASSWORD);
+  await page.keyboard.press("Enter");
+  await page.waitForURL(/\/admin\/documents/, { timeout: 15000 });
+  await page.waitForTimeout(1500);
+  await page.screenshot({ path: path.join(OUT, "07-panel-admin.png") });
+}
 await desktop.close();
 
 // ---- Móvil 390 ----
 const mobile = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, ignoreHTTPSErrors: true });
 const m = await mobile.newPage();
+m.setDefaultTimeout(120000);
 await m.goto(`${BASE}/catalogo`);
 await m.waitForSelector('[data-testid^="product-card-"]');
 await settle(m);
