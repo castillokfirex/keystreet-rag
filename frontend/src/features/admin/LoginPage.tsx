@@ -27,6 +27,8 @@ import {
 } from "@/components/brand/KastMascot";
 import { MotionScope } from "@/components/motion/MotionScope";
 import { authApi } from "@/lib/queries";
+import { DEMO_ADMIN } from "@/demo/credentials";
+import { IS_DEMO } from "@/demo/DemoBanner";
 import { useAuthStore } from "@/stores/auth";
 import { KastShowcase, KastStrip } from "./login/KastScenes";
 import {
@@ -375,6 +377,14 @@ export function LoginPage() {
                 Panel administrativo: fichas PDF, catálogo en COP y auditoría de
                 Kast.
               </p>
+
+              {IS_DEMO && (
+                <p className="mt-3 border-l-2 border-sale bg-mint/60 px-3 py-2 font-mono text-[11px] leading-relaxed text-ink">
+                  Demo pública · entra con{" "}
+                  <strong className="select-all">{DEMO_ADMIN.email}</strong> /{" "}
+                  <strong className="select-all">{DEMO_ADMIN.password}</strong>
+                </p>
+              )}
 
               <form
                 ref={formRef}
