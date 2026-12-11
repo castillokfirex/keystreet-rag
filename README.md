@@ -22,7 +22,7 @@
 
 <br />
 
-<img src="docs/screenshots/01-inicio.png" alt="Portada editorial de Key Street" width="100%" />
+<img src="docs/screenshots/01-inicio-v2.png" alt="Portada editorial de Key Street" width="100%" />
 
 </div>
 
@@ -61,31 +61,31 @@ La demo es el mismo frontend compilado en **modo demo** (`npm run build:demo`): 
   <tr>
     <td width="50%" align="center">
       <strong>Catálogo editorial y filtros sincronizados</strong><br /><br />
-      <img src="docs/screenshots/02-catalogo.png" alt="Catálogo editorial Key Street" width="100%" />
+      <img src="docs/screenshots/02-catalogo-v2.png" alt="Catálogo editorial Key Street" width="100%" />
     </td>
     <td width="50%" align="center">
       <strong>Ficha de producto, tallas EU y pedido por WhatsApp</strong><br /><br />
-      <img src="docs/screenshots/03-detalle.png" alt="Detalle de producto Key Street" width="100%" />
+      <img src="docs/screenshots/03-detalle-v2.png" alt="Detalle de producto Key Street" width="100%" />
     </td>
   </tr>
   <tr>
     <td width="65%" align="center">
       <strong>Asistente Kast con citas verificadas por página</strong><br /><br />
-      <img src="docs/screenshots/04-asistente-kast.png" alt="Chat de Kast con citas verificadas" width="100%" />
+      <img src="docs/screenshots/04-asistente-kast-v2.png" alt="Chat de Kast con citas verificadas" width="100%" />
     </td>
     <td width="35%" align="center">
       <strong>Experiencia móvil responsive</strong><br /><br />
-      <img src="docs/screenshots/05-catalogo-movil.png" alt="Catálogo en móvil" width="240" />
+      <img src="docs/screenshots/05-catalogo-movil-v2.png" alt="Catálogo en móvil" width="240" />
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <strong>Probador 3D con avatar personalizable</strong><br /><br />
-      <img src="docs/screenshots/06-probador-3d.png" alt="Probador 3D con avatar, piel, cabello y ropa" width="100%" />
+      <img src="docs/screenshots/06-probador-3d-v2.png" alt="Probador 3D con avatar, piel, cabello y ropa" width="100%" />
     </td>
     <td width="50%" align="center">
       <strong>Panel admin: PDF indexados y borrado verificado</strong><br /><br />
-      <img src="docs/screenshots/07-panel-admin.png" alt="Panel administrativo de documentos PDF" width="100%" />
+      <img src="docs/screenshots/07-panel-admin-v2.png" alt="Panel administrativo de documentos PDF" width="100%" />
     </td>
   </tr>
 </table>
@@ -106,34 +106,15 @@ La demo es el mismo frontend compilado en **modo demo** (`npm run build:demo`): 
 
 ## 🏗️ Arquitectura
 
-```mermaid
-flowchart LR
-  U([Cliente / Admin]) -->|HTTPS :443| F[Nginx + React 19]
-  F -->|/api/v1| B[Spring Boot 3.5<br/>Java 21]
-  B -->|JDBC + RLS| P[(PostgreSQL 16<br/>+ pgvector)]
-  B -->|PDF temporal<br/>tmpfs en RAM| R[rag-service<br/>FastAPI + LangChain]
-  R -->|fragmentos y vectores| P
-  R -->|embeddings y chat| G{{Google Gemini API}}
-  R -.->|callback de indexación| B
-```
+<img src="docs/diagramas/arquitectura.png?v=2" alt="Arquitectura de Key Street: cliente, Nginx y React, Spring Boot, rag-service, PostgreSQL con pgvector y Google Gemini" width="100%" />
+
+<sub>Fuente editable del diagrama: <a href="docs/diagramas/arquitectura.mmd"><code>docs/diagramas/arquitectura.mmd</code></a></sub>
 
 ### Ciclo efímero de un PDF (sin almacenar el binario)
 
-```mermaid
-sequenceDiagram
-  participant A as Admin (navegador)
-  participant B as Backend Spring Boot
-  participant R as rag-service (FastAPI)
-  participant DB as PostgreSQL + pgvector
-  A->>B: Sube PDF por HTTPS (tamaño, MIME, Tika, PDFBox, ClamAV)
-  B->>B: Guarda temporal en tmpfs (RAM) + SHA-256
-  B-)R: Ingesta asíncrona (INTERNAL_API_TOKEN)
-  R->>R: Extracción, OCR Tesseract, secciones y chunks 500–1.000 tokens
-  R->>DB: Texto + vector(768) + página + sección + modelo
-  R-->>B: Callback con conteo de fragmentos y páginas OCR
-  B->>B: Verifica conteo/modelo y BORRA el PDF temporal
-  B-->>A: INDEXED · "PDF temporal eliminado ✓ verificado"
-```
+<img src="docs/diagramas/ciclo-pdf.png?v=2" alt="Ciclo efímero de un PDF: subida, indexación, callback y borrado verificado" width="100%" />
+
+<sub>Fuente editable del diagrama: <a href="docs/diagramas/ciclo-pdf.mmd"><code>docs/diagramas/ciclo-pdf.mmd</code></a></sub>
 
 | Servicio | Stack | Puerto | Función |
 |---|---|---|---|
