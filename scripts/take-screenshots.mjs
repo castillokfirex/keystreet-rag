@@ -47,19 +47,19 @@ page.setDefaultTimeout(120000);
 await page.goto(`${BASE}/`);
 await page.waitForSelector('[data-testid^="product-card-"]');
 await settle(page);
-await page.screenshot({ path: path.join(OUT, "01-inicio.png") });
+await page.screenshot({ path: path.join(OUT, "01-inicio-v2.png") });
 
 await page.goto(`${BASE}/catalogo`);
 await page.waitForSelector('[data-testid^="product-card-"]');
 await settle(page);
 await page.evaluate(() => window.scrollTo(0, 360));
 await page.waitForTimeout(500);
-await page.screenshot({ path: path.join(OUT, "02-catalogo.png") });
+await page.screenshot({ path: path.join(OUT, "02-catalogo-v2.png") });
 
 await page.goto(`${BASE}/producto/adidas-samba-og-blanco-negro`);
 await page.waitForSelector("h1");
 await page.waitForTimeout(1200);
-await page.screenshot({ path: path.join(OUT, "03-detalle.png") });
+await page.screenshot({ path: path.join(OUT, "03-detalle-v2.png") });
 
 await page.goto(`${BASE}/catalogo`);
 await page.waitForSelector('[data-testid^="product-card-"]');
@@ -69,13 +69,13 @@ await page.getByLabel("Escribe tu pregunta para Kast").fill("¿El Adidas Samba O
 await page.getByRole("button", { name: /Enviar pregunta a Kast/i }).click();
 await page.getByTestId("citation-list").first().waitFor({ timeout: 20000 }).catch(() => {});
 await page.waitForTimeout(1500);
-await page.screenshot({ path: path.join(OUT, "04-asistente-kast.png") });
+await page.screenshot({ path: path.join(OUT, "04-asistente-kast-v2.png") });
 
 // Probador 3D a pantalla completa
 await page.goto(`${BASE}/producto/adidas-samba-og-blanco-negro/probador`);
 await page.waitForSelector("canvas", { timeout: 30000 }).catch(() => {});
 await page.waitForTimeout(4000);
-await page.screenshot({ path: path.join(OUT, "06-probador-3d.png"), timeout: 120000 });
+await page.screenshot({ path: path.join(OUT, "06-probador-3d-v2.png"), timeout: 120000 });
 
 // Panel administrativo (en la demo usa la cuenta pública)
 if (process.env.QA_ADMIN_EMAIL && process.env.QA_ADMIN_PASSWORD) {
@@ -85,7 +85,7 @@ if (process.env.QA_ADMIN_EMAIL && process.env.QA_ADMIN_PASSWORD) {
   await page.keyboard.press("Enter");
   await page.waitForURL(/\/admin\/documents/, { timeout: 15000 });
   await page.waitForTimeout(1500);
-  await page.screenshot({ path: path.join(OUT, "07-panel-admin.png") });
+  await page.screenshot({ path: path.join(OUT, "07-panel-admin-v2.png") });
 }
 await desktop.close();
 
@@ -98,7 +98,7 @@ await m.waitForSelector('[data-testid^="product-card-"]');
 await settle(m);
 await m.evaluate(() => window.scrollTo(0, 120));
 await m.waitForTimeout(500);
-await m.screenshot({ path: path.join(OUT, "05-catalogo-movil.png") });
+await m.screenshot({ path: path.join(OUT, "05-catalogo-movil-v2.png") });
 await mobile.close();
 
 await browser.close();

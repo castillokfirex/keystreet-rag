@@ -1,0 +1,13 @@
+sequenceDiagram
+  participant A as Admin (navegador)
+  participant B as Backend Spring Boot
+  participant R as rag-service (FastAPI)
+  participant DB as PostgreSQL + pgvector
+  A->>B: Sube PDF por HTTPS (tamaño, MIME, Tika, PDFBox, ClamAV)
+  B->>B: Guarda temporal en tmpfs (RAM) + SHA-256
+  B-)R: Ingesta asíncrona (INTERNAL_API_TOKEN)
+  R->>R: Extracción, OCR Tesseract, secciones y chunks 500–1.000 tokens
+  R->>DB: Texto + vector(768) + página + sección + modelo
+  R-->>B: Callback con conteo de fragmentos y páginas OCR
+  B->>B: Verifica conteo/modelo y BORRA el PDF temporal
+  B-->>A: INDEXED · "PDF temporal eliminado ✓ verificado"

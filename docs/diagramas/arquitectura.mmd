@@ -1,0 +1,8 @@
+flowchart LR
+  U([Cliente / Admin]) -->|HTTPS :443| F[Nginx + React 19]
+  F -->|/api/v1| B[Spring Boot 3.5<br/>Java 21]
+  B -->|JDBC + RLS| P[(PostgreSQL 16<br/>+ pgvector)]
+  B -->|PDF temporal<br/>tmpfs en RAM| R[rag-service<br/>FastAPI + LangChain]
+  R -->|fragmentos y vectores| P
+  R -->|embeddings y chat| G{{Google Gemini API}}
+  R -.->|callback de indexación| B
